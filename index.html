@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>درخت آرزوهای کریسمس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<header><div class="eyebrow">A LITTLE MAGIC FOR EVERYONE</div><h1>درخت آرزوهای کریسمس</h1><p>یک آرزو بنویس؛ شاید چراغی در دل کسی روشن شود ✨</p></header>
+<main>
+<section class="tree-panel">
+  <div class="tree-glow"></div><div class="star">★</div>
+  <div class="tree"><div class="tree-layer l1"></div><div class="tree-layer l2"></div><div class="tree-layer l3"></div><div class="trunk"></div>
+    <span class="ornament o1">✦</span><span class="ornament o2">●</span><span class="ornament o3">✧</span><span class="ornament o4">●</span><span class="ornament o5">✦</span><span class="ornament o6">●</span><span class="ornament o7">✧</span><span class="ornament o8">●</span>
+  </div>
+  <div class="tree-caption">هر آویز، یک آرزو؛ هر آرزو، یک امید</div>
+</section>
+<section class="write-card">
+  <div class="section-title"><span>🎁</span><div><h2>یادگاری خودت را آویزان کن</h2><p>یک آرزو، خاطره یا پیام مهربانانه بنویس.</p></div></div>
+  <form id="wishForm">
+    <label for="name">اسم یا لقب دلخواه <small>(اختیاری)</small></label><input id="name" maxlength="28" placeholder="مثلاً یک دوست کریسمسی">
+    <label for="message">آرزو یا یادگاری تو</label><textarea id="message" maxlength="300" required placeholder="آرزو می‌کنم..."></textarea>
+    <div class="form-bottom"><span id="counter">۰ / ۳۰۰</span><button id="submitBtn" type="submit">آویزان کردن روی درخت ✨</button></div>
+  </form>
+  <p class="notice">لطفاً اطلاعات خصوصی مثل شماره تلفن، نشانی یا رمزها را ننویس. پیام‌ها عمومی و برای همه قابل مشاهده‌اند.</p>
+  <div id="status" role="status"></div>
+</section>
+<section class="wishes-section">
+  <div class="wishes-heading"><div><h2>آرزوهای آویزان‌شده</h2><p>پیام‌های قشنگی که همه با هم ساخته‌ایم</p></div><span class="count" id="wishCount">۰ پیام</span></div>
+  <div id="wishes" class="wishes"><div class="empty">در حال آماده‌کردن چراغ‌های درخت...</div></div>
+</section>
+</main>
+<footer>ساخته‌شده با کمی جادو و کلی آرزوی خوب <span>❄</span></footer>
+<script type="module" src="app.js"></script>
+</body></html>
